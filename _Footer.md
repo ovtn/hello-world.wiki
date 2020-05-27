@@ -1,1 +1,1 @@
-This is the second page in the wiki.
+This is the footer.
